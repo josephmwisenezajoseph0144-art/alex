@@ -1,0 +1,27 @@
+<!Doctype html>
+<html>
+    <head><tittle>Home work 2</tittle></head>
+    <body>
+        <h1> id="heading">My profile</h1>
+        <p id="info">Click a button to change me.</p>
+        <button id="update">update</button>
+        <button id="reset">Reset</button>
+        <script>
+
+            const heading = document.getElementById("heading");
+            const info = document.getElementById("info");
+
+            document.getElementId("update").addEventListener("click", function () {
+                heading.inner.HTML = "Welcome,Mwiseneza Joseph!";
+                info.innerHTML = "This text was changed by Javascript.";
+                info.style.color = "blue";
+            });
+
+            document.getElementById("reset").addEventlistener("click", function () {
+                heading.innerHTML = "My Profile";
+                info.innerHTML= "Click a button to change me.";
+                info.style.color = "black";
+            });
+                   </script>
+                   </body>
+                   </html>
